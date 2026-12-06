@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mcstnslm",
+  "version": "${version}",
+  "name": "mcstnslm",
+  "description": "Legit-paced stun slam and mace swap helper for Minecraft 1.21.11.",
+  "authors": [
+    "mcstnslm"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mcstnslm.McStnSlmClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
